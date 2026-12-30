@@ -1,0 +1,11 @@
+**/__pycache__/
+.hypothesis
+**/.mypy_cache/
+env
+.env
+.vscode
+.cache
+app.db
+.hypothesis
+.schemathesis
+weights.npy

@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+numpy
+mypy
+python-jose[cryptography]
+passlib
+python-multipart
+hypothesis
+schemathesis
+sqlalchemy
+python-dotenv
+pytest

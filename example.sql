@@ -1,0 +1,12 @@
+INSERT INTO Book (title,isbn,author) VALUES("Crime and Punishment","9780140449136","Fiódor Dostoievski");
+INSERT INTO Book (title,isbn,author) VALUES("Metamorphosis","9781536869637","Franz Kafka");
+INSERT INTO Book (title,isbn,author) VALUES("The King in Yellow","9781782273769","Robert W. Chambers");
+INSERT INTO Book (title,isbn,author) VALUES("Blood Meridian","9781529077162","Cormac McCarthy");
+INSERT INTO Book (title,isbn,author) VALUES("2001:A Space Odyssey","9780451457998","Arthur C. Clarke");
+INSERT INTO Book (title,isbn,author) VALUES("Frankenstein, Or The Modern Prometheus","9780198840824","Mary Shelley");
+INSERT INTO Book (title,isbn,author) VALUES("Journey to the Center of the Earth","9781950435364","Jules Verne");
+INSERT INTO Book (title,isbn,author) VALUES("No Longer Human","9780811204811","Osamu Dazai");
+INSERT INTO Book (title,isbn,author) VALUES("The Picture of Dorian Gray","9780141439570","Oscar Wilde");
+INSERT INTO Book (title,isbn,author) VALUES("Black Cat and Other Tales","9781517729660","Edgar Allan Poe");
+INSERT INTO Book (title,isbn,author) VALUES("I Have No Mouth and I Must Scream: Stories","9781497643079","Harlan Ellison");
+INSERT INTO Book (title,isbn,author) VALUES("Lady Chatterley's Lover","9780141441498","D. H. Lawrence");
